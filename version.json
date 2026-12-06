@@ -1,0 +1,10 @@
+{
+  "android": {
+    "minVersionCode": 4,
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.halkegitim.app"
+  },
+  "ios": {
+    "minBuild": 1,
+    "storeUrl": ""
+  }
+}
