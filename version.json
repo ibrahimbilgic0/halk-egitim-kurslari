@@ -8,8 +8,8 @@
     "storeUrl": "https://apps.apple.com/tr/app/id6841518739",
     "ads": {
       "enabled": true,
-      "openIntervalMinutes": 240,
-      "listEvery": 12
+      "openIntervalMinutes": 60,
+      "listEvery": 8
     }
   }
 }
